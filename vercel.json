@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "framework": "nextjs",
+  "buildCommand": "next build",
+  "installCommand": "npm install",
+  "regions": ["cle1"],
+  "env": {
+    "NEXTAUTH_URL": "https://aidiran.io",
+    "NODE_ENV": "production"
+  }
+}
